@@ -1,0 +1,22 @@
+{
+  "title": "Dynamic Reservoir Operating Bounds With Foundation Time Series Models: Compact Script Bundle",
+  "upload_type": "software",
+  "publication_date": "2026-06-30",
+  "version": "v1.0.0",
+  "creators": [
+    {
+      "name": "van Galen Ratera, Alex",
+      "affiliation": "Utrecht University"
+    }
+  ],
+  "description": "Compact thesis software bundle containing the Appendix A Python entry scripts and minimal support modules. Larger data files are excluded: ResOpsUS files, GloLakes NetCDF files, and POINTDATA files.",
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "reservoir operations",
+    "Chronos-2",
+    "GloLakes",
+    "ResOpsUS",
+    "reproducibility"
+  ]
+}

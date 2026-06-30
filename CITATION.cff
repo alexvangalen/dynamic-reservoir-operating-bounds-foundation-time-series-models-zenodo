@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Dynamic Reservoir Operating Bounds With Foundation Time Series Models: Compact Script Bundle"
+type: software
+authors:
+  - family-names: "van Galen Ratera"
+    given-names: "Alex"
+    affiliation: "Utrecht University"
+repository-code: "https://github.com/alexvangalen/dynamic-reservoir-operating-bounds-foundation-time-series-models-zenodo"
+version: "v1.0.0"
+date-released: "2026-06-30"
+license: "MIT"
+abstract: "Compact thesis software bundle containing the Appendix A Python entry scripts and minimal support modules for analyses of dynamic reservoir operating bounds with foundation time series models."
+keywords:
+  - reservoir operations
+  - Chronos-2
+  - GloLakes
+  - ResOpsUS
+  - reproducibility

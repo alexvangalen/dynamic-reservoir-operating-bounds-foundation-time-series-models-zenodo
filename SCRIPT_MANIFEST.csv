@@ -1,0 +1,40 @@
+role,path,reason
+entry,chronos2/build_covariates.py,Chronos-2 covariate preprocessing
+entry,chronos2/run_covariate_bounds.py,Chronos-2 bound prediction runner
+entry,chronos2/foundation_model_screening.py,Appendix A.1 foundation-model screening
+entry,chronos2/build_screening_figures.py,Appendix A.1 screening figure builder
+entry,chronos2/build_screening_report.py,Appendix A.1 screening report builder
+entry,chronos2/validate_glolakes_bounds.py,Appendix A.8 GloLakes RF baseline validation
+entry,resopsus_outflow_validation/sentinel2_effcap_closure.py,Appendix A.2 and A.5 quantile/capacity and robustness closure
+entry,resopsus_outflow_validation/combined_satellite_validation.py,Appendix A.3 routed satellite closure
+entry,resopsus_outflow_validation/daily_sim_check.py,Appendix A.4 daily release check
+entry,resopsus_outflow_validation/static_feature_chronos_experiment.py,Appendix A.6 analysis-repository static-feature equivalent
+entry,resopsus_outflow_validation/compare_point_models.py,Appendix A.7 point-model sensitivity
+entry,resopsus_outflow_validation/thesis_runs.py,Appendix A.8 ResOpsUS RF baseline retraining
+entry,resopsus_outflow_validation/rolling_context_hindcast.py,Appendix A.10 rolling-context hindcast
+entry,corrected_outflow_appendix_package_20260620/code_used/make_corrected_outflow_appendix.py,Appendix A.2/A.9 beta and outflow-correction appendix builder
+entry,corrected_outflow_appendix_package_20260620/code_used/make_static_feature_monthly_screening.py,Appendix A.6 package static-feature screening script
+entry,corrected_outflow_appendix_package_20260620/code_used/run_lower_beta_sensitivity.py,Appendix A.9 lower-beta sensitivity runner
+entry,make_thesis_round2_figures.py,Appendix A.11 thesis figure helper
+support,bound_model_adapters.py,Imported by selected preprocessing and validation scripts
+support,point_reservoir_model.py,Imported by selected preprocessing and validation scripts
+support,run_point_model_validation.py,Imported by selected preprocessing scripts
+support,run_rf_validation.py,Imported by selected preprocessing and RF validation scripts
+support,validation_layer.py,Imported by selected validation scripts
+support,chronos2/__init__.py,Package marker
+support,chronos2/bound_utils.py,Imported by selected Chronos and validation scripts
+support,chronos2/glolakes_data.py,Imported by selected GloLakes scripts
+support,resopsus_outflow_validation/__init__.py,Package marker
+support,resopsus_outflow_validation/bounds.py,Imported by selected validation scripts
+support,resopsus_outflow_validation/catalog.py,Imported by selected validation scripts
+support,resopsus_outflow_validation/daan_starfit.py,Imported by selected point-model scripts
+support,resopsus_outflow_validation/glolakes_monthly_resopsus_validation.py,Imported by selected satellite-closure scripts
+support,resopsus_outflow_validation/metrics.py,Imported by selected validation scripts
+support,resopsus_outflow_validation/observations.py,Imported by selected validation scripts
+support,resopsus_outflow_validation/paths.py,Shared path constants
+support,resopsus_outflow_validation/pointdata_steyaert.py,Imported by selected satellite-closure scripts
+support,resopsus_outflow_validation/pointdata_turner.py,Imported by selected point-model scripts
+support,resopsus_outflow_validation/quantile_bounds_experiment.py,Imported by selected static-feature and rolling-context scripts
+support,resopsus_outflow_validation/runner.py,Imported by selected thesis/RF scripts
+support,resopsus_outflow_validation/simulation.py,Imported by selected point-model scripts
+support,resopsus_outflow_validation/units.py,Imported by selected observation scripts
